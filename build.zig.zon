@@ -1,0 +1,17 @@
+.{
+    .name = .credential_vault,
+    .version = "0.1.0",
+    .fingerprint = 0xbd707e0063502b23,
+    .minimum_zig_version = "0.17.1",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "tests",
+        "docs",
+        "setup.sh",
+        "README.md",
+        "AGENTS.md",
+        "GLOSSARY.md",
+    },
+}
